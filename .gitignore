@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+data_dummy/
+BDSL*/
+runs/
+saved_models/
+sampling_test/
+*.h5
+*.keras
