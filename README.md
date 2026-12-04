@@ -186,6 +186,4 @@ Caveats when comparing:
 - **Splitting tool:** it no longer deletes an existing output folder unless
   `--overwrite` is passed, and it reports missing videos.
 
-## License
 
-See [LICENSE](LICENSE).
