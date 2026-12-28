@@ -7,7 +7,7 @@ small feed-forward classifier.
 
 This is the code for the SignVision model in the paper
 [*Bangla Sign Language Recognition: Comparing Deep Learning Approaches using a
-Custom Dataset*](JAIR_Sign_Revised.pdf). The paper also compares I3D and TGCN
+Custom Dataset*](Bangla_Sign_Revised.pdf). The paper also compares I3D and TGCN
 models. Those were trained separately in PyTorch and are not part of this repo.
 The paper's dataset ("SHOBDO", 200 Bangla Sign Language words) is proprietary
 and is not included. A synthetic dataset generator is provided so the whole
